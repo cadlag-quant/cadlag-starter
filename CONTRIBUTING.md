@@ -1,11 +1,23 @@
-# Contributing to Cadlag
+# Contributing
 
-We welcome issues and discussions. We currently accept no outside code
-contributions and close outside pull requests without review.
+Thank you for your interest in Cadlag.
 
-For a bug, open an issue in this repository. Include your Cadlag version,
-operating system, Python version, steps to reproduce, expected result and
-actual result. Remove credentials and private data from logs.
+## Code contributions
 
-For vulnerabilities, follow [SECURITY.md](SECURITY.md) and keep the details
-out of public issues.
+Cadlag does not accept outside code contributions for now, so pull requests from
+outside the project will be closed without review. Issues and discussions are
+welcome.
+
+## Reporting bugs
+
+Open an issue at https://github.com/cadlag-quant/cadlag/issues. Include:
+
+- the Cadlag version (`python -m pip show cadlag-ce` shows it);
+- your Python version and operating system;
+- the steps that reproduce the problem;
+- what you expected and what happened, with any error output.
+
+## Security problems
+
+Do not report security problems in public issues. Follow [SECURITY.md](SECURITY.md)
+instead.

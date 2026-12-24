@@ -19,7 +19,7 @@ Cadlag is designed for a single trusted local user.
 
 - The API has no authentication. Anyone who can reach it can read and change its
   configuration and data.
-- The server listens on `127.0.0.1` by default, and the Docker runtime
+- The server listens on `127.0.0.1` by default, and the Cadlag Docker bundle
   publishes its port on `127.0.0.1` only.
 - Exposing the API to a network is not supported. If you need remote access, put
   the API behind an external proxy that authenticates every request.
